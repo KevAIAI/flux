@@ -1,7 +1,7 @@
 <source>
 <publisher>Cookorico</publisher>
 <publisherurl>https://www.cookorico.com</publisherurl>
-<lastupdatedat>2026-11-29 03:00</lastupdatedat>
+<lastupdatedat>2026-11-30 09:00</lastupdatedat>
 
 <job>
   <company>Avalys</company>
@@ -1297,65 +1297,6 @@
   <salary>
     <min>1867.02</min>
     <max>1867.02</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
-  <referencenumber>b25cc3f8-7bf2-48e1-8d04-8432ce1a861a</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Chef de rang]]></title>
-<description><![CDATA[<p>Chef de rang (H/F)</p><p><strong>Lieu :</strong> Marseille – La Valentine (13)<br><strong>Secteur :</strong> Restauration<br><strong>Contrat :</strong> 12 mois<br><strong>Temps de travail :</strong> 35h/semaine</p><p><br>&nbsp;</p><p>Vous avez une première expérience en restauration et souhaitez évoluer vers un poste de chef de rang tout en développant vos compétences professionnelles ?</p><p>Dans le cadre d’une formation avec <strong>Avalys Formation</strong>, vous travaillez directement au sein du restaurant et bénéficiez en parallèle d’une <strong>formation à distance</strong>, sans journées à passer en centre de formation.</p><p><br>&nbsp;</p><p>Vos missions</p><p>Accueillir et installer les clients</p><p>Présenter la carte et conseiller les clients</p><p>Prendre les commandes et assurer le suivi du service</p><p>Coordonner le service sur votre rang</p><p>Veiller à la satisfaction des clients tout au long du repas</p><p>Superviser la mise en place et le débarrassage des tables</p><p>Assurer la liaison entre la salle et la cuisine</p><p>Participer aux encaissements</p><p>Veiller au respect des règles d’hygiène et de sécurité</p><p>Contribuer au bon fonctionnement de la salle et au travail d’équipe</p><p><br>&nbsp;</p><p>Une formation sans temps d’école</p><p>Avec <strong>Avalys Formation</strong>, vous développez vos compétences directement sur le terrain tout en préparant une <strong>qualification reconnue dans le secteur de la restauration</strong>.</p><p>La formation se fait à distance, sans journées à passer en centre de formation. Le restaurant choisit le créneau des 4h de formation hebdomadaire.</p><br><p>Nous proposons</p><p>Un parcours de 12 mois</p><p>35h par semaine</p><p>Une formation à distance avec Avalys Formation</p><p>Aucun retour en centre de formation</p><p>Un accompagnement tout au long du parcours</p><p>Une expérience concrète en service et en gestion d’un rang</p><p>Une qualification reconnue à la clé</p><p>Aucun frais à prévoir pour le candidat</p> <p>Profil recherché</p><p>Vous avez une première expérience en restauration</p><p>Vous êtes dynamique, sérieux(se) et organisé(e)</p><p>Vous avez le sens du service et un bon relationnel</p><p>Vous aimez le contact avec les clients</p><p>Vous savez travailler en équipe et gérer les priorités</p><p>Vous souhaitez développer vos compétences et prendre davantage de responsabilités</p>  <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-03</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-03</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>Apprentissage</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-n69CgK?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-n69CgK?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[Marseille]]></city>
-      <zip>13000</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>1916</min>
-    <max>1916</max>
     <currency>EUR</currency>
     <timeunit></timeunit>
   </salary>
@@ -3518,65 +3459,6 @@
       <country>France</country>
       <city><![CDATA[Bayonne]]></city>
       <zip>64100</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>1867.02</min>
-    <max>1867.02</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
-  <referencenumber>a96098ee-fc85-466a-98a7-eb8e739103c3</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Employé(e) libre service H/F]]></title>
-<description><![CDATA[<p><strong>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. AVALYS s’adresse aux acteurs du commerce, de la grande distribution et de la relation client.</strong></p><p>Dans le cadre de notre développement et en partenariat avec nos entreprises d’accueil, nous recherchons des <strong>Employé(e)s Libre-Service H/F en apprentissage</strong> souhaitant se former tout en acquérant une expérience professionnelle concrète en entreprise.</p><p>Vos missions</p><p>Au sein d’un magasin et accompagné(e) par votre tuteur, vous participerez notamment à :</p><ul><li>Réceptionner et contrôler les marchandises ;</li><li>Mettre les produits en rayon et assurer leur bonne présentation ;</li><li>Effectuer le réassort des rayons ;</li><li>Vérifier les prix, l’étiquetage et les dates de péremption ;</li><li>Maintenir les rayons propres, organisés et attractifs ;</li><li>Renseigner et orienter les clients ;</li><li>Participer à la gestion des stocks ;</li><li>Respecter les règles d’hygiène, de sécurité et les procédures du magasin.</li></ul><p>Modalités de l’apprentissage</p><p><strong>Cette offre est proposée dans le cadre d’un contrat d’apprentissage avec un rythme de 30 heures par semaine en entreprise + 5 heures de formation à distance (distanciel).</strong></p> <p>Profil recherché</p><p>Vous êtes dynamique, motivé(e) et souhaitez apprendre un métier dans le secteur du commerce ou de la grande distribution.</p><p>Vous êtes :</p><ul><li>Ponctuel(le) et sérieux(se) ;</li><li>Organisé(e) et réactif(ve) ;</li><li>À l’aise avec le travail en équipe ;</li><li>Doté(e) d’un bon relationnel ;</li><li>Motivé(e) par le contact client et le travail en magasin.</li></ul><p><strong>Débutant(e) accepté(e) : votre motivation et votre envie d’apprendre feront la différence.</strong></p><p>Ce que nous vous proposons</p><ul><li>Une formation professionnalisante ;</li><li>Une expérience concrète en entreprise ;</li><li>Un accompagnement tout au long de votre parcours ;</li><li>L’acquisition de compétences directement applicables dans les métiers du commerce et de la grande distribution.</li></ul>  <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-02</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-02</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>Apprentissage</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-2pDo9L?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-2pDo9L?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[La Ciotat]]></city>
-      <zip>13600</zip>
       <address><![CDATA[]]></address>
       <countrycode></countrycode>
       <region/>
