@@ -1,7 +1,7 @@
 <source>
 <publisher>Cookorico</publisher>
 <publisherurl>https://www.cookorico.com</publisherurl>
-<lastupdatedat>2026-12-10 03:00</lastupdatedat>
+<lastupdatedat>2026-12-11 09:00</lastupdatedat>
 
 <job>
   <company>Avalys</company>
@@ -1238,65 +1238,6 @@
   <salary>
     <min>2600</min>
     <max>2800</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
-  <referencenumber>94fb66c3-7b37-4448-942b-57dd9691d4cb</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Assistant pédagogique terrain en Restauration (H/F) - CDI Temps Plein 38h]]></title>
-<description><![CDATA[<p>Secteur Lyon – Recrutement</p><br><p><strong>Assistant(e) pédagogique terrain en restauration (H/F)</strong></p><br><p>Qui sommes-nous ?</p><p>Dans le cadre de notre forte croissance et du développement de nos activités de formation, nous renforçons notre équipe pédagogique sur le secteur lyonnais en recrutant un(e) Assistant(e) pédagogique terrain en restauration.</p><br><p>Vos missions :</p><p>Rattaché(e) au Responsable Formation, vous intervenez directement au sein de nos restaurants partenaires afin d’assurer le suivi et l’accompagnement des apprenants en alternance dans leur parcours de formation à distance.</p><p>Votre mission principale consiste à favoriser leur engagement, leur assiduité et leur progression tout au long de leur parcours pédagogique.</p><br><p>À ce titre, vous :</p><p>- Effectuez des visites régulières au sein des restaurants partenaires.</p><p>- Assurez le suivi individualisé des apprenants dans leur parcours de formation à distance.</p><p>- Contrôlez l’avancement hebdomadaire des modules de formation sur notre plateforme e-learning.</p><p>- Veillez à l’assiduité des apprenants et au respect du calendrier pédagogique.</p><p>- Accompagnez les apprenants dans l’organisation de leur temps de formation et l’utilisation des outils numériques.</p><p>- Identifiez les retards, les difficultés et les éventuels risques de décrochage.</p><p>- Motivez et responsabilisez les apprenants afin de favoriser leur progression et leur autonomie.</p><p>&nbsp;- Maintenez une communication régulière avec les responsables de restaurant et les tuteurs afin de favoriser les bonnes conditions de formation.</p><p>- Assurez un reporting régulier de vos interventions et de la progression des apprenants auprès du Responsable Formation.</p><p>- Participez activement à l’amélioration continue des dispositifs de suivi et d’accompagnement pédagogique.</p><br><p>Profil recherché :</p><p>Au-delà de votre expérience professionnelle en restauration, nous accordons une importance particulière à votre savoir-être.</p><p>Nous recherchons une personne :</p><p>Dotée d’excellentes qualités relationnelles et d’un véritable sens de l’accompagnement.</p><p>Dynamique, enthousiaste et positive.</p><p>Capable de motiver, de mobiliser et de responsabiliser les apprenants.</p><p>À l’écoute et capable d’adapter son accompagnement aux différents profils.</p><p>Organisée, autonome et rigoureuse dans le suivi de ses missions.</p><p>À l’aise avec les outils informatiques et les plateformes numériques.</p><p>Capable de gérer simultanément le suivi de plusieurs apprenants et établissements.</p><p>À l’aise dans le travail d’équipe et la communication.</p><br><p><i>Une expérience en restauration rapide, en restauration traditionnelle, en management d’équipe ou dans l’accompagnement pédagogique est fortement appréciée.</i></p><br><p>Ce que nous vous proposons :</p><p>CDI à temps plein – 38 heures hebdomadaires.</p><p>Poste basé sur le secteur lyonnais.</p><p>Déplacements réguliers au sein de nos restaurants partenaires.</p><p>Intégration au sein d’une équipe engagée et passionnée.</p><p>Participation à un projet de développement ambitieux.</p><p>Environnement de travail stimulant où l’humain et la réussite des apprenants sont au cœur de nos priorités.</p><p><br>&nbsp;</p>   <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-25</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-25</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>CDI</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-re5eDm?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-re5eDm?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[Lyon]]></city>
-      <zip>69000</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>2500</min>
-    <max>2600</max>
     <currency>EUR</currency>
     <timeunit></timeunit>
   </salary>
