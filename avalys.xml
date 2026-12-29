@@ -1,8 +1,67 @@
 <source>
 <publisher>Cookorico</publisher>
 <publisherurl>https://www.cookorico.com</publisherurl>
-<lastupdatedat>2026-12-28 03:00</lastupdatedat>
+<lastupdatedat>2026-12-29 09:01</lastupdatedat>
 
+<job>
+  <company>Avalys</company>
+  <companydescription/>
+  <companyuuid>59044813718</companyuuid>
+  <logotype></logotype>
+  <headquarters>
+    <country></country>
+    <city></city>
+    <postalcode></postalcode>
+    <zip></zip>
+    <address></address>
+    <countrycode></countrycode>
+    <region/>
+  </headquarters>
+  <referencenumber>aecdf2ee-22f0-437f-8cb0-cbf9e5d45ef8</referencenumber>
+  <jobboardid>cookorico</jobboardid>
+  <title><![CDATA[Employé polyvalent H/F - Boulangerie Ange - Contrat d'Apprentissage]]></title>
+<description><![CDATA[<p>Créée en <strong>2008 à Miramas</strong>, Boulangerie Ange est aujourd’hui devenue l’un des principaux réseaux de boulangeries en France. L’enseigne compte désormais <strong>plus de 300 boulangeries en France </strong>et poursuit son développement à l’international, notamment au Canada.</p><p><br>&nbsp;</p><p>Avec son concept mêlant <strong>boulangerie, restauration rapide et snacking</strong>, Ange propose chaque jour du pain, des viennoiseries, des pâtisseries, mais aussi des sandwichs, pizzas, salades et autres produits gourmands.&nbsp;</p><p><br>&nbsp;</p><p>Dans le cadre de cette dynamique, nous recherchons un(e) <strong>Apprenti(e) Employé(e) Polyvalent(e) </strong>pour rejoindre notre équipe.<br>&nbsp;</p><p><strong>Un poste principalement orienté vente et relation client</strong></p><p>Au sein de notre boulangerie, les missions seront principalement axées sur la <strong>vente et la relation client</strong>. Vous serez formé(e) à l’accueil, au conseil, à la vente et à la mise en valeur de nos produits, tout en participant au bon fonctionnement de la boulangerie.</p><p><br>&nbsp;</p><p><strong>Vos missions :</strong></p><p>Accueillir chaque client avec le sourire et créer une expérience chaleureuse</p><p>Conseiller les clients et les accompagner dans leurs choix</p><p>Présenter et mettre en valeur les produits Ange</p><p>Réaliser les ventes et les opérations d’encaissement</p><p>Préparer les commandes et assurer un service rapide et de qualité</p><p>Participer aux opérations commerciales et à la fidélisation de la clientèle</p><p>Effectuer le réassort et veiller à la disponibilité des produits</p><p>Maintenir un espace de vente propre, attractif et bien approvisionné</p><p>Participer à la réception et au rangement des marchandises</p><p>Respecter les règles d’hygiène, de sécurité et les procédures de l’enseigne</p><p><br>&nbsp;</p><p><strong>Le profil recherché</strong></p><p>Nous recherchons avant tout <strong>une personne souriante, dynamique et motivée</strong>, qui souhaite apprendre et évoluer dans le domaine de la vente et la restauration</p><p><br>&nbsp;</p><p>Vous êtes :</p><p>À l’aise avec le contact client</p><p>Souriant(e), accueillant(e) et enthousiaste</p><p>Dynamique et réactif(ve)</p><p>Ponctuel(le), sérieux(se) et organisé(e)</p><p>À l’écoute et doté(e) d’un bon sens du service</p><p>Motivé(e) par le commerce et la vente</p><p>À l’aise dans le travail en équipe</p><p><br>&nbsp;</p><p><strong>Aucune expérience n’est exigée : votre motivation et votre envie d’apprendre feront la différence !</strong></p><p><br>&nbsp;</p><p><strong>Pourquoi rejoindre Ange ?</strong></p><p>Rejoindre Ange, c’est intégrer une enseigne en pleine croissance, qui mise sur <strong>la formation, l’accompagnement et l’évolution de ses collaborateurs</strong>. L’enseigne met notamment en avant la formation, les possibilités de mobilité et d’évolution en interne, ainsi que l’apprentissage au sein de son réseau.</p><p><br>&nbsp;</p><p><strong>Vous aimez le contact, le commerce et souhaitez apprendre un vrai métier dans une enseigne dynamique ?</strong></p><p><br>&nbsp;</p><p>&nbsp;<strong>Rejoignez l’aventure Ange !</strong></p>   <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
+  <startdate>2026-12-28</startdate>
+  <enddate></enddate>
+  <createddate>2026-12-28</createddate>
+  <remotestatus></remotestatus>
+  <employmenttype>Apprentissage</employmenttype>
+  <employmentlevel></employmentlevel>
+  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-jiDtlQ?utm_source=cookorico]]></url>
+  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-jiDtlQ?utm_source=cookorico]]></applyurl>
+  <coverimageurl></coverimageurl>
+  <pitch></pitch>
+  <applybuttontext/>
+  <locations>
+    <location>
+      <country>France</country>
+      <city><![CDATA[Antibes]]></city>
+      <zip>06160</zip>
+      <address><![CDATA[]]></address>
+      <countrycode></countrycode>
+      <region/>
+    </location>
+  </locations>
+  <customfields/>
+  <department>
+    <name></name>
+  </department>
+  <role>
+    <name/>
+  </role>
+  <recruiter>
+    <name></name>
+    <email></email>
+    <phone></phone>
+  </recruiter>
+  <tags/>
+  <salary>
+    <min>22768.2</min>
+    <max>22768.2</max>
+    <currency>EUR</currency>
+    <timeunit></timeunit>
+  </salary>
+</job>
 <job>
   <company>Avalys</company>
   <companydescription/>
@@ -1256,65 +1315,6 @@
     <countrycode></countrycode>
     <region/>
   </headquarters>
-  <referencenumber>fea5ca2d-66cd-48cd-9389-9592f46ed5f2</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Employé Polyvalent de Restauration (H/F) - Bagelstein - Paris]]></title>
-<description><![CDATA[<p>Employé Polyvalent de Restauration (H/F) – Apprentissage</p><p><strong>Lieu :</strong> Paris<br><strong>Secteur :</strong> Restauration rapide<br><strong>Contrat :</strong> Apprentissage – 12 mois<br><strong>Temps de travail :</strong> 35h/semaine</p><p>Vous souhaitez travailler dans la restauration rapide et vous former directement sur le terrain, sans retourner à l’école ?</p><p>Dans le cadre d’un apprentissage avec <strong>Avalys Formation</strong>, vous travaillez directement au sein de <strong>Bagelstein</strong> à Paris et bénéficiez en parallèle d’une formation à distance, sans journées à passer en centre de formation.</p><p>Vos missions</p><ul><li>Accueillir et conseiller les clients</li><li>Prendre les commandes et assurer le service</li><li>Préparer les produits et les commandes</li><li>Participer à la mise en place</li><li>Effectuer les encaissements</li><li>Veiller au respect des règles d’hygiène et de sécurité</li><li>Participer au nettoyage et au rangement du restaurant</li><li>Travailler en équipe afin d’assurer un service de qualité</li></ul><p><br>&nbsp;</p><p>Nous proposons</p><ul><li>Contrat d’apprentissage de 12 mois</li><li>35h/semaine</li><li>Formation à distance avec Avalys Formation</li><li>Pas de journées en centre de formation</li><li>Accompagnement tout au long de l’apprentissage</li><li>Expérience professionnelle concrète en restauration rapide</li><li>Qualification à la clé</li><li>Aucun frais à prévoir pour le candidat</li></ul> <p>Profil recherché</p><p>Nous recherchons une personne <strong>dynamique, sérieuse et motivée</strong>, souhaitant apprendre un métier tout en travaillant.</p><p>Débutants acceptés. Une première expérience en restauration ou en relation client est un plus.</p><p>Vous appréciez le travail en équipe, avez un bon relationnel et souhaitez développer vos compétences dans le secteur de la restauration rapide.</p><p>Une formation sans temps d’école</p><p>Pas besoin de retourner sur les bancs de l’école : la formation se fait <strong>à distance avec Avalys Formation</strong>, en complément de votre activité au restaurant.</p><p>Vous apprenez directement sur le terrain tout en préparant une <strong>qualification reconnue dans le secteur de la restauration</strong>.</p>  <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-26</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-26</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>Apprentissage</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-uh80yC?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-uh80yC?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[Paris]]></city>
-      <zip>75</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>1867.02</min>
-    <max>1867.02</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
   <referencenumber>e263fe3b-b70e-46bf-a76f-48e5de1374e7</referencenumber>
   <jobboardid>cookorico</jobboardid>
   <title><![CDATA[Employé Polyvalent de Restauration en Apprentissage - BURGER KING]]></title>
@@ -2338,124 +2338,6 @@
       <country>France</country>
       <city><![CDATA[Saint-Nazaire]]></city>
       <zip>44600</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>22404.2</min>
-    <max>22404.2</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
-  <referencenumber>1ed595e7-7a32-4430-9d50-cfb28a74b0d7</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Serveur(se) - Apprentissage]]></title>
-<description><![CDATA[<p>Apprentissage</p><p><strong>Lieu :</strong> NICE<br><strong>Contrat :</strong> Apprentissage – 12 mois<br><strong>Temps de travail :</strong> 35h/semaine</p><p>Vous souhaitez travailler dans la restauration et <strong>vous former directement sur le terrain, sans retourner à l’école</strong> ?</p><p>Dans le cadre d’un apprentissage avec <strong>Avalys Formation</strong>, vous travaillerez au sein d’un restaurant spécialisé dans les sushis et bénéficierez en parallèle d’une <strong>formation à distance</strong>, sans journées à passer en centre de formation.</p><p>Vos missions</p><p>Au sein du restaurant, vous participerez notamment à :</p><ul><li>Accueillir et installer les clients</li><li>Présenter la carte et conseiller les clients</li><li>Prendre les commandes</li><li>Assurer le service en salle</li><li>Veiller à la satisfaction des clients</li><li>Préparer et débarrasser les tables</li><li>Participer à la mise en place de la salle</li><li>Effectuer les encaissements</li><li>Respecter les règles d’hygiène et de sécurité</li><li>Participer au nettoyage et au rangement</li></ul><p><br>&nbsp;</p><p>Nous proposons</p><ul><li>Un contrat d’apprentissage de 12 mois</li><li>Une formation à distance avec Avalys Formation</li><li>Pas de journées à passer en centre de formation</li><li>Un accompagnement tout au long du parcours</li><li>Une expérience professionnelle dans un restaurant de sushis</li><li>Une qualification à la clé</li></ul><p><strong>Aucun frais n’est à prévoir pour le candidat.</strong></p><br><br><p><strong>Profil recherché</strong></p><p>Nous recherchons une personne <strong>souriante, dynamique, sérieuse et motivée</strong>, ayant le sens du contact et appréciant le travail en équipe.</p><p>Débutants acceptés : l’objectif est de vous permettre d’apprendre le métier de serveur tout en acquérant une expérience professionnelle.</p><p>Une première expérience en restauration ou en relation client est un plus.</p><p>Une formation sans temps d’école</p><br><p>Pas besoin de retourner sur les bancs de l’école : <strong>la formation se fait à distance avec Avalys Formation</strong>, en complément de votre activité en restaurant.</p><br><p>Vous apprenez directement sur le terrain tout en préparant un <strong>diplôme reconnu dans le secteur de la restauration</strong>.</p>   <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-02</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-02</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>Apprentissage</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-TAVdgy?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-TAVdgy?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[Nice]]></city>
-      <zip>06000</zip>
-      <address><![CDATA[]]></address>
-      <countrycode></countrycode>
-      <region/>
-    </location>
-  </locations>
-  <customfields/>
-  <department>
-    <name></name>
-  </department>
-  <role>
-    <name/>
-  </role>
-  <recruiter>
-    <name></name>
-    <email></email>
-    <phone></phone>
-  </recruiter>
-  <tags/>
-  <salary>
-    <min>1867.02</min>
-    <max>1867.02</max>
-    <currency>EUR</currency>
-    <timeunit></timeunit>
-  </salary>
-</job>
-<job>
-  <company>Avalys</company>
-  <companydescription/>
-  <companyuuid>59044813718</companyuuid>
-  <logotype></logotype>
-  <headquarters>
-    <country></country>
-    <city></city>
-    <postalcode></postalcode>
-    <zip></zip>
-    <address></address>
-    <countrycode></countrycode>
-    <region/>
-  </headquarters>
-  <referencenumber>6f25f3a3-ffca-463c-a034-ca55304648c7</referencenumber>
-  <jobboardid>cookorico</jobboardid>
-  <title><![CDATA[Employé polyvalent H/F - Boulangerie Ange - Contrat d'Apprentissage]]></title>
-<description><![CDATA[<p>Créée en <strong>2008 à Miramas</strong>, Boulangerie Ange est aujourd’hui devenue l’un des principaux réseaux de boulangeries en France. L’enseigne compte désormais <strong>plus de 300 boulangeries en France </strong>et poursuit son développement à l’international, notamment au Canada.</p><p><br>&nbsp;</p><p>Avec son concept mêlant <strong>boulangerie, restauration rapide et snacking</strong>, Ange propose chaque jour du pain, des viennoiseries, des pâtisseries, mais aussi des sandwichs, pizzas, salades et autres produits gourmands.&nbsp;</p><p><br>&nbsp;</p><p>Dans le cadre de cette dynamique, nous recherchons un(e) <strong>Apprenti(e) Employé(e) Polyvalent(e) </strong>pour rejoindre notre équipe.<br>&nbsp;</p><p><strong>Un poste principalement orienté vente et relation client</strong></p><p>Au sein de notre boulangerie, les missions seront principalement axées sur la <strong>vente et la relation client</strong>. Vous serez formé(e) à l’accueil, au conseil, à la vente et à la mise en valeur de nos produits, tout en participant au bon fonctionnement de la boulangerie.</p><p><br>&nbsp;</p><p><strong>Vos missions :</strong></p><p>Accueillir chaque client avec le sourire et créer une expérience chaleureuse</p><p>Conseiller les clients et les accompagner dans leurs choix</p><p>Présenter et mettre en valeur les produits Ange</p><p>Réaliser les ventes et les opérations d’encaissement</p><p>Préparer les commandes et assurer un service rapide et de qualité</p><p>Participer aux opérations commerciales et à la fidélisation de la clientèle</p><p>Effectuer le réassort et veiller à la disponibilité des produits</p><p>Maintenir un espace de vente propre, attractif et bien approvisionné</p><p>Participer à la réception et au rangement des marchandises</p><p>Respecter les règles d’hygiène, de sécurité et les procédures de l’enseigne</p><p><br>&nbsp;</p><p><strong>Le profil recherché</strong></p><p>Nous recherchons avant tout <strong>une personne souriante, dynamique et motivée</strong>, qui souhaite apprendre et évoluer dans le domaine de la vente et la restauration</p><p><br>&nbsp;</p><p>Vous êtes :</p><p>À l’aise avec le contact client</p><p>Souriant(e), accueillant(e) et enthousiaste</p><p>Dynamique et réactif(ve)</p><p>Ponctuel(le), sérieux(se) et organisé(e)</p><p>À l’écoute et doté(e) d’un bon sens du service</p><p>Motivé(e) par le commerce et la vente</p><p>À l’aise dans le travail en équipe</p><p><br>&nbsp;</p><p><strong>Aucune expérience n’est exigée : votre motivation et votre envie d’apprendre feront la différence !</strong></p><p><br>&nbsp;</p><p><strong>Pourquoi rejoindre Ange ?</strong></p><p>Rejoindre Ange, c’est intégrer une enseigne en pleine croissance, qui mise sur <strong>la formation, l’accompagnement et l’évolution de ses collaborateurs</strong>. L’enseigne met notamment en avant la formation, les possibilités de mobilité et d’évolution en interne, ainsi que l’apprentissage au sein de son réseau.</p><p><br>&nbsp;</p><p><strong>Vous aimez le contact, le commerce et souhaitez apprendre un vrai métier dans une enseigne dynamique ?</strong></p><p><br>&nbsp;</p><p>&nbsp;<strong>Rejoignez l’aventure Ange !</strong></p>   <p>Créé en 2012, Avalys est un organisme de formation professionnelle pour adultes. Avalys s'adresse aux acteurs de la restauration, du commerce et de la relation client.</p>]]></description>
-  <startdate>2026-11-02</startdate>
-  <enddate></enddate>
-  <createddate>2026-11-02</createddate>
-  <remotestatus></remotestatus>
-  <employmenttype>Apprentissage</employmenttype>
-  <employmentlevel></employmentlevel>
-  <url><![CDATA[https://www.hw-recruteur.com/offer/joboffer/offre-134027-oYAWbW?utm_source=cookorico]]></url>
-  <applyurl><![CDATA[https://www.hw-recruteur.com/offer/apply/134027-oYAWbW?utm_source=cookorico]]></applyurl>
-  <coverimageurl></coverimageurl>
-  <pitch></pitch>
-  <applybuttontext/>
-  <locations>
-    <location>
-      <country>France</country>
-      <city><![CDATA[Antibes]]></city>
-      <zip>06160</zip>
       <address><![CDATA[]]></address>
       <countrycode></countrycode>
       <region/>
